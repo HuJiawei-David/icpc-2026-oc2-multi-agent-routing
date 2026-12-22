@@ -1,7 +1,6 @@
 # ICPC 2026 Online Challenge 2 (Huawei)
 
-> **Preliminary: 44 / 7,341 · 914.941 points** (top 0.6%)
-> Finals: results pending.
+> **44 / 7,341 · 914.941 points** (top 0.6%)
 
 [中文版 / Chinese](README.zh-CN.md)
 

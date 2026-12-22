@@ -1,7 +1,6 @@
 # ICPC 2026 Online Challenge 2 (Huawei)
 
-> **初赛榜：44 / 7,341 · 914.941 分**（前 0.6%）
-> 终测：结果待公布。
+> **44 / 7,341 · 914.941 分**（前 0.6%）
 
 [English version](README.md)
 
